@@ -1,10 +1,10 @@
 # vLLM Multi-LoRA GPU Benchmarks & Preflight LoRA Auditor
 
-Reproducible benchmark harness, standalone streaming `.safetensors` LoRA auditor, figure generator, and sanitized raw JSON measurements backing the three-part engineering series on `vilkhovskiy.ru`:
+Reproducible benchmark harness, standalone streaming `.safetensors` LoRA auditor, figure generator, and sanitized raw JSON measurements backing the three-part engineering series on `vilkhovskiy.com` (EN) and `vilkhovskiy.ru` (RU):
 
-1. **Part 1. Multi-LoRA Physics, ModelOpt NVFP4 & GPU Economics:** [multi-lora-five-gpu-generations-amdahl-tco](https://vilkhovskiy.ru/blog/multi-lora-five-gpu-generations-amdahl-tco/)
-2. **Part 2. Packing Four Security Agents on RTX PRO 6000: Multi-LoRA vs MIG & SGLang:** [four-security-agents-rtx-pro-6000-multilora-engines](https://vilkhovskiy.ru/blog/four-security-agents-rtx-pro-6000-multilora-engines/)
-3. **Part 3. LoRA Preflight Audit, FP8 Quality, Guided Decoding & vLLM Nondeterminism:** [lora-audit-quantization-and-nondeterminism-vllm](https://vilkhovskiy.ru/blog/lora-audit-quantization-and-nondeterminism-vllm/)
+1. **Part 1. Multi-LoRA Physics, ModelOpt NVFP4 & GPU Economics:** [EN (`vilkhovskiy.com`)](https://vilkhovskiy.com/blog/multi-lora-five-gpu-generations-amdahl-tco/) | [RU (`vilkhovskiy.ru`)](https://vilkhovskiy.ru/blog/multi-lora-five-gpu-generations-amdahl-tco/)
+2. **Part 2. Packing Four Security Agents on RTX PRO 6000: Multi-LoRA vs MIG & SGLang:** [EN (`vilkhovskiy.com`)](https://vilkhovskiy.com/blog/four-security-agents-rtx-pro-6000-multilora-engines/) | [RU (`vilkhovskiy.ru`)](https://vilkhovskiy.ru/blog/four-security-agents-rtx-pro-6000-multilora-engines/)
+3. **Part 3. LoRA Preflight Audit, FP8 Quality, Guided Decoding & vLLM Nondeterminism:** [EN (`vilkhovskiy.com`)](https://vilkhovskiy.com/blog/lora-audit-quantization-and-nondeterminism-vllm/) | [RU (`vilkhovskiy.ru`)](https://vilkhovskiy.ru/blog/lora-audit-quantization-and-nondeterminism-vllm/)
 
 ## Headline Findings
 
