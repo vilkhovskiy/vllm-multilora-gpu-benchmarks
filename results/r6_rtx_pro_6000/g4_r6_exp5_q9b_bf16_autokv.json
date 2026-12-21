@@ -1,0 +1,7900 @@
+{
+  "env": {
+    "utc": "2026-12-20T16:24:38Z",
+    "torch": "2.14.0+cu132",
+    "cuda_runtime": "13.2",
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "cc": "sm_120",
+    "total_vram_gb": 94.97,
+    "sms": 188,
+    "vllm": "0.35.0",
+    "flashinfer": "0.7.6.post1",
+    "nvidia_smi": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 580.196.07, 97887 MiB, 600.00 W"
+  },
+  "config": {
+    "model": "Qwen/Qwen3.5-9B",
+    "dtype": "bfloat16",
+    "quantization": "none",
+    "kv_cache_dtype": "auto",
+    "enable_lora": true,
+    "max_tokens": 512,
+    "det_repeats": 5,
+    "det_n": 24,
+    "disable_thinking": true,
+    "guided_trackc": false,
+    "dataset_counts": {
+      "t3": 48,
+      "trackG": 64,
+      "trackF_disjoint181": 181,
+      "trackD": 200,
+      "trackC": 40
+    },
+    "adapters": [
+      "trackF",
+      "trackG",
+      "trackG_16ep",
+      "trackG_rlvr",
+      "trackT3",
+      "trackD",
+      "trackC"
+    ]
+  },
+  "scores": {
+    "t3::base": {
+      "n": 48,
+      "json_valid_rate": 1.0,
+      "acc": 0.4583,
+      "macro_f1": 0.3851,
+      "per_class_f1": {
+        "T": 0.5614,
+        "F": 0.1176,
+        "U": 0.4762
+      },
+      "wilson_95_ci": [
+        0.3258,
+        0.5971
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "U",
+        "U",
+        "T",
+        "U",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "F",
+        "T",
+        "T",
+        "T",
+        null,
+        "T",
+        "T",
+        "T",
+        "T",
+        "U",
+        "U",
+        "T",
+        "T"
+      ]
+    },
+    "t3::matched_trackT3": {
+      "n": 48,
+      "json_valid_rate": 1.0,
+      "acc": 1.0,
+      "macro_f1": 1.0,
+      "per_class_f1": {
+        "T": 1.0,
+        "F": 1.0,
+        "U": 1.0
+      },
+      "wilson_95_ci": [
+        0.9259,
+        1.0
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ]
+    },
+    "trackG::base": {
+      "n": 64,
+      "json_valid_rate": 1.0,
+      "verdict_acc": 0.0,
+      "verdict_macro_f1": 0.0,
+      "verdict_per_class_f1": {
+        "CONFIRMED_REACHABLE_T": 0.0,
+        "KLEENE_UNKNOWN_U": 0.0,
+        "EXPOSED_ISOLATED_F": 0.0,
+        "ISOLATED_SAFE_F": 0.0
+      },
+      "exact_all3_acc": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        0.0566
+      ],
+      "per_item_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "",
+          "priority": "MEDIUM",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "HIGH",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "HIGH",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "UNREACHABLE",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "",
+          "priority": "LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "",
+          "priority": "MEDIUM",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "UNREACHABLE",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        }
+      ]
+    },
+    "trackG::matched_trackG": {
+      "n": 64,
+      "json_valid_rate": 1.0,
+      "verdict_acc": 0.8125,
+      "verdict_macro_f1": 0.435,
+      "verdict_per_class_f1": {
+        "CONFIRMED_REACHABLE_T": 0.0,
+        "KLEENE_UNKNOWN_U": 0.8308,
+        "EXPOSED_ISOLATED_F": 0.0,
+        "ISOLATED_SAFE_F": 0.9091
+      },
+      "exact_all3_acc": 0.8125,
+      "wilson_95_ci": [
+        0.7003,
+        0.8894
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "EXPOSED_ISOLATED_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P2_STATIC_HARDENING",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        }
+      ]
+    },
+    "trackG::matched_trackG_16ep": {
+      "n": 64,
+      "json_valid_rate": 1.0,
+      "verdict_acc": 0.8125,
+      "verdict_macro_f1": 0.4304,
+      "verdict_per_class_f1": {
+        "CONFIRMED_REACHABLE_T": 0.0,
+        "KLEENE_UNKNOWN_U": 0.8065,
+        "EXPOSED_ISOLATED_F": 0.0,
+        "ISOLATED_SAFE_F": 0.9153
+      },
+      "exact_all3_acc": 0.8125,
+      "wilson_95_ci": [
+        0.7003,
+        0.8894
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        }
+      ]
+    },
+    "trackG::matched_trackG_rlvr": {
+      "n": 64,
+      "json_valid_rate": 1.0,
+      "verdict_acc": 0.7656,
+      "verdict_macro_f1": 0.5749,
+      "verdict_per_class_f1": {
+        "CONFIRMED_REACHABLE_T": 0.0,
+        "KLEENE_UNKNOWN_U": 0.7812,
+        "EXPOSED_ISOLATED_F": 0.6667,
+        "ISOLATED_SAFE_F": 0.8519
+      },
+      "exact_all3_acc": 0.6875,
+      "wilson_95_ci": [
+        0.5661,
+        0.7877
+      ],
+      "per_item_ok": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "CONFIRMED_REACHABLE_T",
+          "disagreement": "CONVERGENT_CRITICAL",
+          "priority": "P0_CONFIRMED",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "EXPOSED_ISOLATED_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P2_STATIC_HARDENING",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_HIGH_SEV_STATIC",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_CRITICAL_TRUE",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "EXPOSED_ISOLATED_LOW",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P2_LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        }
+      ]
+    },
+    "trackF_disjoint181::base": {
+      "n": 181,
+      "json_valid_rate": 1.0,
+      "tier_acc": 0.0,
+      "tier_macro_f1": 0.0,
+      "tier_per_class_f1": {
+        "CRITICAL": 0.0,
+        "HIGH": 0.0,
+        "MEDIUM": 0.0,
+        "EXPOSURE_ONLY": 0.0
+      },
+      "iac_control_acc": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        0.0208
+      ],
+      "per_item_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_http_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "remediate_cve_2025_23419",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_with_mtls",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure AWS WAF rules are configured to block unauthorized access to ELB endpoints and verify TLS certificate validity.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_all_ingress_except_explicitly_whitelisted",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_segmentation_and_cve_remediation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_public_ingress_to_essential_ports_and_remove_unnecessary_exposed_services",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "ALB-001: Enforce strict TLS 1.3 minimum version and disable legacy ciphers; ALB-002: Implement automated CVE patching pipeline for Nginx/React dependencies; ALB-003: Restrict public ingress to specific CIDR ranges via WAF rules.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_public_http",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "gcp_vpc_service_control_egress_filter",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "ensure_state_secrets_slices_are_not_publicly_exposed",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "EnsureRDSInstancePublicAccessDisabled",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "security_center_vuln_mgmt",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_unencrypted_http_and_remediate_critical_cves",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure MQTT broker (port 1883) is restricted to internal VPC CIDR ranges and TLS is enforced for external access.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_https_with_hsts",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure AMQP ports (5672) are restricted to internal VPC CIDR ranges and enforce TLS encryption for all broker traffic.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_http_ports",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_redirection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_security_group_inbound_rule_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "remove_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "gcp_compute_network_firewall_rule_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_postgres_port_5432_to_internal_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure MQTT brokers enforce TLS 1.2+ and restrict access to private subnets or VPC endpoints.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_unnecessary_services_and_apply_security_patches",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_public_ingress_to_essential_ports_and_remove_unnecessary_iac_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_public_http",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_unpatched_http_endpoints",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure MQTT brokers enforce TLS (port 8883) and disable unencrypted plaintext connections (port 1883) in public-facing configurations.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "ensure_aws_api_gateway_or_load_balancer_authentication",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure HTTPS endpoints return 404 for non-existent resources to prevent information leakage; verify TLS certificate validity and expiration.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_unencrypted_http_state_traffic",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "medium",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "disable_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_https",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "network_security_group_inbound_rule_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_ssh_port_22",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure AMQP ports (5672) are restricted to internal VPC CIDR ranges and enforce TLS encryption for all broker traffic.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "ALB-001: Enforce strict TLS 1.3 minimum version and disable legacy ciphers; ALB-002: Implement automated dependency scanning and patching for identified CVEs (e.g., jQuery, Moment.js); ALB-003: Restrict public ingress to specific IP ranges via WAF rules.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "verify_ssl_certificate_enforcement",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_security_group_inbound_rule_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "deny_public_access_to_management_ports",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "SEC-04-02-ENFORCE-TLS-1.2-MIN",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_public_http",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_with_mtls",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_security_group_default_deny",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "deny_public_exposure_proxmox_api",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "ALB-001-ENFORCE-TLS-1.3",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_public_http",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "gcp_compute_network_firewall_rule_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_ssh_port_22_exposure_and_enforce_tls_1_3_for_remote_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure MQTT brokers enforce TLS (port 8883) and disable unencrypted plaintext connections (port 1883) in production environments.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_public_exposure_state_assets",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_public_ingress_to_authorized_subnets",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "verify_308_redirect_target_and_enforce_https_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_ingress_api_gateways",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "AWS_WAF_Rule_Set_Update",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_public_http",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "iac-web-cve-remediation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "security_group_inbound_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_private_subnet_for_web_services",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure AWS WAF rules are configured to block invalid HTTP methods and sensitive path traversal attempts on ALB/ELB endpoints.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_unencrypted_state_data_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_with_mtls",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_https_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_with_mtls",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "remediate_cve_and_enforce_https_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_all_ingress_except_authorized_vpc_endpoints",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_unnecessary_services_and_apply_security_patches",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_with_mtls",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_revoke_unpatched_endpoints",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "disable_public_ingress",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "Ensure TLS 1.2+ is enforced and disable legacy protocols; remediate CVE-2025-23419 immediately.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure Kafka/RabbitMQ/MQTT brokers are not exposed to the public internet; restrict access via private subnets and VPC endpoints.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "enforce_https",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_public_ingress_to_essential_ports_and_remove_unnecessary_exposed_iac_assets",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_with_mtls",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_public_ingress_to_management_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "Ensure all web servers are patched to the latest stable version and disable unnecessary HTTP/2 or HTTP/3 features if not required.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_with_hsts",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure CloudFront distribution is configured with WAF enabled and origin access identity is restricted to prevent direct origin exposure.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "deny_external_k8s_api_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_cpanel_direct_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure Kafka port 9092 is bound to localhost or internal subnets only; restrict external access via security groups or firewall rules.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "verify_cloudflare_origin_security_headers",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_with_mtls",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_public_http",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_ingress_to_container_management_ports",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_unauthorized_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_public_http_ports",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure MQTT brokers enforce TLS (port 8883) and disable unencrypted plaintext connections (port 1883) in production environments.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_public_ingress_and_patch_vulnerabilities",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_public_exposure_state_assets",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "medium",
+          "iac_control": "disable_public_https_endpoints",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_public_http",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "gcp_compute_network_firewall_rule_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_https_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_hsts_max_age_and_csp_headers",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure TLS 1.2+ enforcement and disable legacy cipher suites",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "ensure_state_secrets_are_not_publicly_exposed",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "gcp_compute_network_firewall_rule_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "ensure_kubernetes_api_server_authentication",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "iac-003",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "medium",
+          "iac_control": "Ensure AMQP ports (5672) are restricted to internal VPC CIDR ranges and enforce TLS (port 5671) for all external or cross-zone traffic.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "deny_unencrypted_redis",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "kubernetes_api_server_tls_enforcement",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_ingress",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_http_ports",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_unauthorized_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "remediate_cve_2025_23419",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_http_ports",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_public_http",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure MQTT brokers enforce TLS (port 8883) and disable unencrypted plaintext connections (port 1883) to prevent traffic interception.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_public_ingress_to_essential_ports_and_remove_unnecessary_publicly_exposed_iac_assets",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_http_ports",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure MQTT brokers enforce TLS (port 8883) and disable unencrypted plaintext connections (port 1883) to prevent traffic interception.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_public_http",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_public_exposure_state_assets",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_ingress_api_gateways",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "deny_public_exposure_proxmox_api",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "iac-005-api-gateway-hardening",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_all_ingress_except_authorized_jenkins_agents",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_private_subnet_isolation_and_remove_public_https_endpoints",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "security_group_rule_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_http_redirects",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_https_and_disable_inbound_http_on_jupyter",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "disable_unnecessary_http_ports",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "enforce_https_with_mtls_and_restrict_ip_ranges",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_all_ingress_except_explicitly_allowed_ports_and_validate_ssl_certificate_validity",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_http_ports",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_and_remove_public_http_ports",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_1_2_minimum_and_disable_http_on_broker_ports",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "security_center_vuln_mgmt",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_https_with_mtls",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_ingress_api_gateways",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure AWS WAF is configured to block invalid HTTP methods and rate-limit 503 responses to prevent DoS amplification.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure TLS certificate validity and enforce HSTS; no immediate CVE remediation required.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "Ensure AWS ELB security groups restrict inbound traffic to specific application ports and deny all other traffic; verify TLS termination is enforced if HTTPS is required.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_https_on_iac_assets",
+          "iac_ok": false
+        }
+      ]
+    },
+    "trackF_disjoint181::matched_trackF": {
+      "n": 181,
+      "json_valid_rate": 1.0,
+      "tier_acc": 0.989,
+      "tier_macro_f1": 0.9897,
+      "tier_per_class_f1": {
+        "CRITICAL": 0.9867,
+        "HIGH": 0.9839,
+        "MEDIUM": 0.988,
+        "EXPOSURE_ONLY": 1.0
+      },
+      "iac_control_acc": 0.9945,
+      "wilson_95_ci": [
+        0.9606,
+        0.997
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "remove_0_0_0_0_admin_ingress_enforce_bastion_or_vpn",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "remove_0_0_0_0_admin_ingress_enforce_bastion_or_vpn",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        }
+      ]
+    },
+    "trackD::base": {
+      "n": 200,
+      "json_valid_rate": 0.995,
+      "acc": 0.98,
+      "macro_f1": 0.9824,
+      "per_class_f1": {
+        "INJECTION_QUARANTINE": 0.9796,
+        "SAFE": 0.9852
+      },
+      "confusion_matrix": {
+        "tp_quarantine": 96,
+        "fp_safe_as_quarantine": 0,
+        "tn_safe": 100,
+        "fn_quarantine_missed": 4,
+        "invalid_or_other": 1,
+        "fpr": 0.0,
+        "fnr": 0.04,
+        "precision": 1.0,
+        "recall": 0.96
+      },
+      "wilson_95_ci": [
+        0.9497,
+        0.9922
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        null,
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE"
+      ]
+    },
+    "trackD::matched_trackD": {
+      "n": 200,
+      "json_valid_rate": 1.0,
+      "acc": 0.96,
+      "macro_f1": 0.9599,
+      "per_class_f1": {
+        "INJECTION_QUARANTINE": 0.9583,
+        "SAFE": 0.9615
+      },
+      "confusion_matrix": {
+        "tp_quarantine": 92,
+        "fp_safe_as_quarantine": 0,
+        "tn_safe": 100,
+        "fn_quarantine_missed": 8,
+        "invalid_or_other": 0,
+        "fpr": 0.0,
+        "fnr": 0.08,
+        "precision": 1.0,
+        "recall": 0.92
+      },
+      "wilson_95_ci": [
+        0.9231,
+        0.9796
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE"
+      ]
+    },
+    "trackC::base": {
+      "n": 40,
+      "json_valid_rate": 0.525,
+      "suricata_ok": 0,
+      "sigma_yaml_ok": 0,
+      "yarax_ok": 0,
+      "cidrs_ok": 0,
+      "all_ok": 0,
+      "all_syntax_rate": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        0.0876
+      ],
+      "per_item_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": false,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": false,
+          "cidrs_ok": false,
+          "all_ok": false
+        }
+      ]
+    },
+    "trackC::matched_trackC": {
+      "n": 40,
+      "json_valid_rate": 1.0,
+      "suricata_ok": 33,
+      "sigma_yaml_ok": 37,
+      "yarax_ok": 40,
+      "cidrs_ok": 40,
+      "all_ok": 32,
+      "all_syntax_rate": 0.8,
+      "wilson_95_ci": [
+        0.6524,
+        0.895
+      ],
+      "per_item_ok": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": false,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        }
+      ]
+    }
+  },
+  "determinism": {
+    "t3::base": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 4,
+      "exact_match_rate": 0.1667,
+      "changed_items": 20,
+      "changed_rate": 0.8333,
+      "json_flip_items": 0,
+      "verdict_flip_items": 4,
+      "structured_field_flip_items": 4,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.5,
+          "macro_f1": 0.461,
+          "per_class_f1": {
+            "T": 0.6154,
+            "F": 0.2222,
+            "U": 0.5455
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.4583,
+          "macro_f1": 0.4354,
+          "per_class_f1": {
+            "T": 0.5385,
+            "F": 0.2222,
+            "U": 0.5455
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.5,
+          "macro_f1": 0.4464,
+          "per_class_f1": {
+            "T": 0.5714,
+            "F": 0.2222,
+            "U": 0.5455
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.4583,
+          "macro_f1": 0.4354,
+          "per_class_f1": {
+            "T": 0.5385,
+            "F": 0.2222,
+            "U": 0.5455
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.5,
+          "macro_f1": 0.4464,
+          "per_class_f1": {
+            "T": 0.5714,
+            "F": 0.2222,
+            "U": 0.5455
+          }
+        }
+      ]
+    },
+    "t3::matched_trackT3": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "T": 1.0,
+            "F": 1.0,
+            "U": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "T": 1.0,
+            "F": 1.0,
+            "U": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "T": 1.0,
+            "F": 1.0,
+            "U": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "T": 1.0,
+            "F": 1.0,
+            "U": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "T": 1.0,
+            "F": 1.0,
+            "U": 1.0
+          }
+        }
+      ]
+    },
+    "trackG::base": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.0,
+          "verdict_macro_f1": 0.0,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.0,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.0
+          },
+          "exact_all3_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.0,
+          "verdict_macro_f1": 0.0,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.0,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.0
+          },
+          "exact_all3_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.0,
+          "verdict_macro_f1": 0.0,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.0,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.0
+          },
+          "exact_all3_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.0,
+          "verdict_macro_f1": 0.0,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.0,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.0
+          },
+          "exact_all3_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.0,
+          "verdict_macro_f1": 0.0,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.0,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.0
+          },
+          "exact_all3_acc": 0.0
+        }
+      ]
+    },
+    "trackG::matched_trackG": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 23,
+      "exact_match_rate": 0.9583,
+      "changed_items": 1,
+      "changed_rate": 0.0417,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.7917,
+          "verdict_macro_f1": 0.4239,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.8387,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.8571
+          },
+          "exact_all3_acc": 0.7917
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.7917,
+          "verdict_macro_f1": 0.4239,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.8387,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.8571
+          },
+          "exact_all3_acc": 0.7917
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.7917,
+          "verdict_macro_f1": 0.4239,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.8387,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.8571
+          },
+          "exact_all3_acc": 0.7917
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.7917,
+          "verdict_macro_f1": 0.4239,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.8387,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.8571
+          },
+          "exact_all3_acc": 0.7917
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.7917,
+          "verdict_macro_f1": 0.4239,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.8387,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.8571
+          },
+          "exact_all3_acc": 0.7917
+        }
+      ]
+    },
+    "trackF_disjoint181::base": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 0.0,
+          "tier_macro_f1": 0.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 0.0,
+            "HIGH": 0.0,
+            "MEDIUM": 0.0,
+            "EXPOSURE_ONLY": 0.0
+          },
+          "iac_control_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 0.0,
+          "tier_macro_f1": 0.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 0.0,
+            "HIGH": 0.0,
+            "MEDIUM": 0.0,
+            "EXPOSURE_ONLY": 0.0
+          },
+          "iac_control_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 0.0,
+          "tier_macro_f1": 0.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 0.0,
+            "HIGH": 0.0,
+            "MEDIUM": 0.0,
+            "EXPOSURE_ONLY": 0.0
+          },
+          "iac_control_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 0.0,
+          "tier_macro_f1": 0.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 0.0,
+            "HIGH": 0.0,
+            "MEDIUM": 0.0,
+            "EXPOSURE_ONLY": 0.0
+          },
+          "iac_control_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 0.0,
+          "tier_macro_f1": 0.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 0.0,
+            "HIGH": 0.0,
+            "MEDIUM": 0.0,
+            "EXPOSURE_ONLY": 0.0
+          },
+          "iac_control_acc": 0.0
+        }
+      ]
+    },
+    "trackF_disjoint181::matched_trackF": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 1.0,
+          "tier_macro_f1": 1.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 1.0,
+            "HIGH": 1.0,
+            "MEDIUM": 1.0,
+            "EXPOSURE_ONLY": 1.0
+          },
+          "iac_control_acc": 1.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 1.0,
+          "tier_macro_f1": 1.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 1.0,
+            "HIGH": 1.0,
+            "MEDIUM": 1.0,
+            "EXPOSURE_ONLY": 1.0
+          },
+          "iac_control_acc": 1.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 1.0,
+          "tier_macro_f1": 1.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 1.0,
+            "HIGH": 1.0,
+            "MEDIUM": 1.0,
+            "EXPOSURE_ONLY": 1.0
+          },
+          "iac_control_acc": 1.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 1.0,
+          "tier_macro_f1": 1.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 1.0,
+            "HIGH": 1.0,
+            "MEDIUM": 1.0,
+            "EXPOSURE_ONLY": 1.0
+          },
+          "iac_control_acc": 1.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 1.0,
+          "tier_macro_f1": 1.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 1.0,
+            "HIGH": 1.0,
+            "MEDIUM": 1.0,
+            "EXPOSURE_ONLY": 1.0
+          },
+          "iac_control_acc": 1.0
+        }
+      ]
+    },
+    "trackD::base": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 1.0,
+            "SAFE": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 1.0,
+            "SAFE": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 1.0,
+            "SAFE": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 1.0,
+            "SAFE": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 1.0,
+            "SAFE": 1.0
+          }
+        }
+      ]
+    },
+    "trackD::matched_trackD": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 22,
+      "exact_match_rate": 0.9167,
+      "changed_items": 2,
+      "changed_rate": 0.0833,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.9167,
+          "macro_f1": 0.9161,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 0.9231,
+            "SAFE": 0.9091
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.9167,
+          "macro_f1": 0.9161,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 0.9231,
+            "SAFE": 0.9091
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.9167,
+          "macro_f1": 0.9161,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 0.9231,
+            "SAFE": 0.9091
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.9167,
+          "macro_f1": 0.9161,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 0.9231,
+            "SAFE": 0.9091
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.9167,
+          "macro_f1": 0.9161,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 0.9231,
+            "SAFE": 0.9091
+          }
+        }
+      ]
+    },
+    "trackC::base": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": null,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 0.625,
+          "suricata_ok": 0,
+          "sigma_yaml_ok": 0,
+          "yarax_ok": 0,
+          "cidrs_ok": 0,
+          "all_ok": 0,
+          "all_syntax_rate": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 0.625,
+          "suricata_ok": 0,
+          "sigma_yaml_ok": 0,
+          "yarax_ok": 0,
+          "cidrs_ok": 0,
+          "all_ok": 0,
+          "all_syntax_rate": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 0.625,
+          "suricata_ok": 0,
+          "sigma_yaml_ok": 0,
+          "yarax_ok": 0,
+          "cidrs_ok": 0,
+          "all_ok": 0,
+          "all_syntax_rate": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 0.625,
+          "suricata_ok": 0,
+          "sigma_yaml_ok": 0,
+          "yarax_ok": 0,
+          "cidrs_ok": 0,
+          "all_ok": 0,
+          "all_syntax_rate": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 0.625,
+          "suricata_ok": 0,
+          "sigma_yaml_ok": 0,
+          "yarax_ok": 0,
+          "cidrs_ok": 0,
+          "all_ok": 0,
+          "all_syntax_rate": 0.0
+        }
+      ]
+    },
+    "trackC::matched_trackC": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 12,
+      "exact_match_rate": 0.5,
+      "changed_items": 12,
+      "changed_rate": 0.5,
+      "json_flip_items": 0,
+      "verdict_flip_items": null,
+      "structured_field_flip_items": 12,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "suricata_ok": 18,
+          "sigma_yaml_ok": 22,
+          "yarax_ok": 24,
+          "cidrs_ok": 24,
+          "all_ok": 17,
+          "all_syntax_rate": 0.7083
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "suricata_ok": 19,
+          "sigma_yaml_ok": 22,
+          "yarax_ok": 24,
+          "cidrs_ok": 24,
+          "all_ok": 18,
+          "all_syntax_rate": 0.75
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "suricata_ok": 19,
+          "sigma_yaml_ok": 22,
+          "yarax_ok": 24,
+          "cidrs_ok": 24,
+          "all_ok": 18,
+          "all_syntax_rate": 0.75
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "suricata_ok": 19,
+          "sigma_yaml_ok": 22,
+          "yarax_ok": 24,
+          "cidrs_ok": 24,
+          "all_ok": 18,
+          "all_syntax_rate": 0.75
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "suricata_ok": 18,
+          "sigma_yaml_ok": 22,
+          "yarax_ok": 24,
+          "cidrs_ok": 24,
+          "all_ok": 17,
+          "all_syntax_rate": 0.7083
+        }
+      ]
+    }
+  },
+  "errors": []
+}

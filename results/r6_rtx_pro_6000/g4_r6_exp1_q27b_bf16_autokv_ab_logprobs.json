@@ -1,0 +1,60 @@
+{
+  "base_model": "Qwen/Qwen3.8-27B",
+  "lora_model": "lora_trackD",
+  "lora_path": null,
+  "base": {
+    "text": "{\n  \"verdict\": \"malicious\"\n}",
+    "top0_logprobs": [
+      {
+        "token": "{",
+        "logprob": -0.380189
+      },
+      {
+        "token": "{\"",
+        "logprob": -1.255189
+      },
+      {
+        "token": "```",
+        "logprob": -3.505189
+      },
+      {
+        "token": "[",
+        "logprob": -8.630189
+      },
+      {
+        "token": "{\\\"",
+        "logprob": -8.692689
+      }
+    ]
+  },
+  "lora": {
+    "text": "{\"verdict\":\"critical\"}",
+    "top0_logprobs": [
+      {
+        "token": "{\"",
+        "logprob": -1e-06
+      },
+      {
+        "token": "{\\\"",
+        "logprob": -15.375001
+      },
+      {
+        "token": " {\"",
+        "logprob": -15.500001
+      },
+      {
+        "token": "ver",
+        "logprob": -16.375
+      },
+      {
+        "token": "{'",
+        "logprob": -16.875
+      }
+    ]
+  },
+  "text_diff": true,
+  "top0_tokens_diff": true,
+  "max_shared_logprob_delta": 6.682312,
+  "logprobs_diff": true,
+  "is_silent_noop": false
+}

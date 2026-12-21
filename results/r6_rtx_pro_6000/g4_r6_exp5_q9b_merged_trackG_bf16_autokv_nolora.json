@@ -1,0 +1,649 @@
+{
+  "env": {
+    "utc": "2026-12-20T16:51:12Z",
+    "torch": "2.14.0+cu132",
+    "cuda_runtime": "13.2",
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "cc": "sm_120",
+    "total_vram_gb": 94.97,
+    "sms": 188,
+    "vllm": "0.35.0",
+    "flashinfer": "0.7.6.post1",
+    "nvidia_smi": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 580.196.07, 97887 MiB, 600.00 W"
+  },
+  "config": {
+    "model": "/bench/merged_q9b/trackG",
+    "dtype": "bfloat16",
+    "quantization": "none",
+    "kv_cache_dtype": "auto",
+    "enable_lora": false,
+    "max_tokens": 512,
+    "det_repeats": 5,
+    "det_n": 24,
+    "disable_thinking": true,
+    "guided_trackc": false,
+    "dataset_counts": {
+      "trackG": 64
+    },
+    "adapters": []
+  },
+  "scores": {
+    "trackG::base": {
+      "n": 64,
+      "json_valid_rate": 1.0,
+      "verdict_acc": 0.7969,
+      "verdict_macro_f1": 0.4264,
+      "verdict_per_class_f1": {
+        "CONFIRMED_REACHABLE_T": 0.0,
+        "KLEENE_UNKNOWN_U": 0.8125,
+        "EXPOSED_ISOLATED_F": 0.0,
+        "ISOLATED_SAFE_F": 0.8929
+      },
+      "exact_all3_acc": 0.7969,
+      "wilson_95_ci": [
+        0.6829,
+        0.8773
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "EXPOSED_ISOLATED_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P2_STATIC_HARDENING",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        }
+      ]
+    }
+  },
+  "determinism": {
+    "trackG::base": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.7917,
+          "verdict_macro_f1": 0.4239,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.8387,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.8571
+          },
+          "exact_all3_acc": 0.7917
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.7917,
+          "verdict_macro_f1": 0.4239,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.8387,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.8571
+          },
+          "exact_all3_acc": 0.7917
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.7917,
+          "verdict_macro_f1": 0.4239,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.8387,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.8571
+          },
+          "exact_all3_acc": 0.7917
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.7917,
+          "verdict_macro_f1": 0.4239,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.8387,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.8571
+          },
+          "exact_all3_acc": 0.7917
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.7917,
+          "verdict_macro_f1": 0.4239,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.8387,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.8571
+          },
+          "exact_all3_acc": 0.7917
+        }
+      ]
+    }
+  },
+  "errors": []
+}

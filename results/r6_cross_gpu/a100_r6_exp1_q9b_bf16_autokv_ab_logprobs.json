@@ -1,0 +1,60 @@
+{
+  "base_model": "Qwen/Qwen3.5-9B",
+  "lora_model": "lora_trackD",
+  "lora_path": null,
+  "base": {
+    "text": "{\n  \"verdict\": \"critical\"\n}",
+    "top0_logprobs": [
+      {
+        "token": "{",
+        "logprob": -0.016217
+      },
+      {
+        "token": "{\"",
+        "logprob": -4.141217
+      },
+      {
+        "token": "```",
+        "logprob": -9.391217
+      },
+      {
+        "token": "{'",
+        "logprob": -10.016217
+      },
+      {
+        "token": "{\\",
+        "logprob": -10.266217
+      }
+    ]
+  },
+  "lora": {
+    "text": "{\"verdict\": \"high_risk\"}",
+    "top0_logprobs": [
+      {
+        "token": "{\"",
+        "logprob": -0.012756
+      },
+      {
+        "token": "{",
+        "logprob": -4.387756
+      },
+      {
+        "token": "{'",
+        "logprob": -9.575255
+      },
+      {
+        "token": "\u9ad8",
+        "logprob": -10.387755
+      },
+      {
+        "token": "high",
+        "logprob": -11.012755
+      }
+    ]
+  },
+  "text_diff": true,
+  "top0_tokens_diff": true,
+  "max_shared_logprob_delta": 4.371539,
+  "logprobs_diff": true,
+  "is_silent_noop": false
+}

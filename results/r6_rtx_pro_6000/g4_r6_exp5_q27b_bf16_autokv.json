@@ -1,0 +1,5860 @@
+{
+  "env": {
+    "utc": "2026-12-20T16:53:18Z",
+    "torch": "2.14.0+cu132",
+    "cuda_runtime": "13.2",
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "cc": "sm_120",
+    "total_vram_gb": 94.97,
+    "sms": 188,
+    "vllm": "0.35.0",
+    "flashinfer": "0.7.6.post1",
+    "nvidia_smi": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 580.196.07, 97887 MiB, 600.00 W"
+  },
+  "config": {
+    "model": "Qwen/Qwen3.8-27B",
+    "dtype": "bfloat16",
+    "quantization": "none",
+    "kv_cache_dtype": "auto",
+    "enable_lora": true,
+    "max_tokens": 512,
+    "det_repeats": 5,
+    "det_n": 24,
+    "disable_thinking": true,
+    "guided_trackc": false,
+    "dataset_counts": {
+      "t3": 48,
+      "trackG": 64,
+      "trackF_disjoint181": 181,
+      "trackD": 200
+    },
+    "adapters": [
+      "trackF",
+      "trackG",
+      "trackT3",
+      "trackD"
+    ]
+  },
+  "scores": {
+    "t3::base": {
+      "n": 48,
+      "json_valid_rate": 1.0,
+      "acc": 0.5417,
+      "macro_f1": 0.5524,
+      "per_class_f1": {
+        "T": 0.7333,
+        "F": 0.5238,
+        "U": 0.4
+      },
+      "wilson_95_ci": [
+        0.4029,
+        0.6742
+      ],
+      "per_item_ok": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        "T",
+        "F",
+        "F",
+        "F",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "F",
+        "F",
+        "F",
+        null,
+        "F",
+        "T",
+        "F",
+        "F",
+        "F",
+        "F",
+        null,
+        "F",
+        "U",
+        "U",
+        "T",
+        "T",
+        "F",
+        "T",
+        "T",
+        "T",
+        "F",
+        "T",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        null,
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        null,
+        "F",
+        "U",
+        "U"
+      ]
+    },
+    "t3::matched_trackT3": {
+      "n": 48,
+      "json_valid_rate": 1.0,
+      "acc": 1.0,
+      "macro_f1": 1.0,
+      "per_class_f1": {
+        "T": 1.0,
+        "F": 1.0,
+        "U": 1.0
+      },
+      "wilson_95_ci": [
+        0.9259,
+        1.0
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "T",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ]
+    },
+    "trackG::base": {
+      "n": 64,
+      "json_valid_rate": 1.0,
+      "verdict_acc": 0.0,
+      "verdict_macro_f1": 0.0,
+      "verdict_per_class_f1": {
+        "CONFIRMED_REACHABLE_T": 0.0,
+        "KLEENE_UNKNOWN_U": 0.0,
+        "EXPOSED_ISOLATED_F": 0.0,
+        "ISOLATED_SAFE_F": 0.0
+      },
+      "exact_all3_acc": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        0.0566
+      ],
+      "per_item_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'details': 'Trivy reports 30 CRITICAL findings while KICS reports 0 CRITICAL findings. Checkov reports 92 failures without explicit severity mapping, creating a triage gap for high-severity items.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'high_mismatch': True, 'notes': 'Trivy reports 46 CRITICAL findings while KICS reports 0 CRITICAL. Trivy reports 152 HIGH findings while KICS reports 49 HIGH. Checkov reports 502 failed checks, indicating a high volume of policy violations that may not be fully correlated with the severity models of Trivy and KICS.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': False, 'high_severity_overlap': 18, 'notes': 'Trivy and KICS align on 18 HIGH findings. Checkov reports 62 failures but lacks severity mapping in input; KICS reports 0 CRITICAL while Trivy reports 3, indicating potential rule mapping differences for critical infrastructure misconfigurations.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': False, 'high_severity_overlap': 0.65, 'notes': 'Trivy reports 4 CRITICAL findings while KICS reports 0 CRITICAL. Checkov and Trivy align on high-severity network exposure rules (AWS-0031/CKV_AWS_130), but KICS classifies similar EKS public access issues as HIGH/MEDIUM, indicating a severity calibration discrepancy.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_count_variance': 44, 'high_count_variance': 22, 'primary_conflict': 'Trivy reports 44 CRITICAL findings while KICS reports 0 CRITICAL findings, indicating a significant divergence in severity classification or rule mapping for the same underlying infrastructure misconfigurations.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'details': \"Trivy reports 14 CRITICAL findings, while KICS reports 0 CRITICAL findings. Checkov does not provide severity breakdowns but has a high failure count (253), suggesting potential overlap with Trivy's high-severity findings but lacking critical classification.\"}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_count_variance': 13, 'high_count_variance': 273, 'rule_mapping_conflicts': ['AWS-0010 vs CKV2_AWS_6', 'AWS-0011 vs CKV2_AWS_31', 'AWS-0012 vs CKV2_AWS_32'], 'coverage_gap': 'KICS lacks specific AWS S3 encryption checks present in Trivy/Checkov'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': False, 'high_severity_variance': True, 'notes': 'Trivy reports 3 CRITICAL findings while KICS reports 0 CRITICAL. Checkov failed 131 checks, indicating broad non-compliance, but severity mapping differs across tools. Discrepancy in S3 public ACL and RDS logging severity classification.'}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'trivy_vs_kics': 'Trivy reports 1 CRITICAL and 1 MEDIUM security finding, while KICS reports 28 INFO-level findings with no high/critical severity. Disagreement stems from Trivy focusing on security vulnerabilities (DIG-0005, DIG-0008) and KICS focusing on style/documentation compliance.', 'checkov_vs_others': 'Checkov reports 0 passed and 0 failed, indicating it did not scan or recognize the resources, while Trivy and KICS produced findings. This suggests Checkov may have failed to parse the HCL or lacks rules for the specific providers (digitalocean, kubectl, helm).'}",
+          "priority": "MEDIUM",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'trivy_vs_checkov': \"Trivy reports only LOW severity (AWS-0089), while Checkov flags 218 failures including high-impact rules (CKV2_AWS_11, CKV_AWS_115), indicating Trivy's rule coverage is narrower or less sensitive to this configuration.\", 'checkov_vs_kics': 'Checkov fails 218 checks, while KICS reports 562 findings with 6 HIGH and 13 MEDIUM. KICS identifies specific resource misconfigurations (e.g., EIP, DynamoDB PITR) that Checkov may aggregate differently or miss due to rule granularity differences.', 'severity_alignment': \"KICS identifies HIGH severity issues (6) that are not reflected in Trivy (0 HIGH) or explicitly prioritized in Checkov's top rules, suggesting a gap in severity mapping across scanners.\"}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'status': 'HIGH', 'details': 'Significant variance in finding counts (Trivy: 1167, Checkov: 1845 failed, KICS: 3208) and severity distributions. KICS reports significantly more findings, likely due to broader rule coverage or different default configurations. Discrepancies in top rules indicate different rule mappings and severity classifications across scanners.'}",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'severity_mismatch': True, 'high_count_delta': 7, 'notes': 'Trivy reports 10 HIGH findings while KICS reports only 3 HIGH. Checkov failed 86 checks, indicating a broader scope of policy violations than the vulnerability scanners. Discrepancy likely stems from KICS focusing on specific GKE/Compute misconfigurations while Trivy/Checkov cover IAM and network policies more extensively.'}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'details': \"Trivy reports 2 CRITICAL findings (AWS-0038/0040/0041) while KICS reports 0 CRITICAL findings. Checkov reports 23 failures including CKV_AWS_38/39 (public access) which aligns with KICS HIGH/MEDIUM EKS public access findings, but Trivy's critical severity classification for similar network exposure rules creates a severity triage conflict.\"}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'details': 'Trivy reports 1 CRITICAL finding while KICS reports 0 CRITICAL findings; Checkov failed 54 checks vs KICS 63 total findings indicating divergent rule coverage for IAM and network exposure'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "REACHABLE",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'s3_public_access': {'trivy': 'flagged', 'checkov': 'flagged', 'kics': 'flagged'}, 'vpc_flow_logs': {'trivy': 'not_flagged', 'checkov': 'not_flagged', 'kics': 'flagged'}, 'kms_rotation': {'trivy': 'not_flagged', 'checkov': 'not_flagged', 'kics': 'flagged'}}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'severity_mismatch': True, 'critical_count_delta': 4, 'high_count_delta': 3, 'notes': 'Trivy reports 4 CRITICAL findings while KICS reports 0. Checkov and Trivy align on high-severity network exposure, but KICS downgrades most to INFO/LOW, likely due to different default assumption contexts for EKS and IAM.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'high_mismatch': True, 'notes': \"KICS reports 153 CRITICAL findings while Trivy reports only 5. Checkov failed 2243 checks, significantly higher than Trivy's 1673 findings, indicating divergent rule coverage and severity mapping between scanners.\"}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'exists': True, 'details': \"Trivy reports 8 HIGH findings while KICS reports only 1 HIGH finding. Checkov reports 31 failed checks, which is significantly higher than Trivy's 12 findings, indicating different rule coverage or severity mapping between scanners.\"}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'exists': True, 'details': 'Checkov reports 23 failures including CKV_AWS_290 (VPC Flow Logs) and CKV_AWS_355 (Public IP), while Trivy only flags 2 HIGH findings (AWS-0101, AWS-0178) and KICS flags 2 HIGH findings. There is a significant discrepancy in the number of high-severity issues detected across scanners, particularly regarding network security configurations.'}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'exists': True, 'details': 'Trivy reports 2 HIGH severity findings (GCP-0059, GCP-0061) while KICS reports 0 HIGH severity findings, indicating a discrepancy in severity classification or rule coverage for GCP network security controls.'}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'trivy_vs_checkov': 'HIGH', 'trivy_vs_kics': 'MEDIUM', 'checkov_vs_kics': 'MEDIUM'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'trivy_vs_checkov': 'Trivy reported 0 findings while Checkov reported 24 failures, indicating a significant gap in rule coverage or engine version mismatch.', 'checkov_vs_kics': \"Checkov flagged 24 failures including CKV_AWS_312 (Security Group) and CKV_AWS_340 (S3), while KICS reported 14 findings with 3 HIGH severity. KICS identified 'Security Group Without Description' and 'CloudWatch Logging Disabled' which align with Checkov's CKV_AWS_312/340 categories, but the severity weighting differs (Checkov treats these as failed checks, KICS as HIGH/MEDIUM).\", 'consensus': \"All scanners agree on the presence of security group and logging misconfigurations, but Trivy's zero findings suggest it may not be scanning the relevant AWS provider rules or is misconfigured.\"}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'details': 'Trivy reports 24 CRITICAL findings while KICS reports 0 CRITICAL findings. Checkov reports 519 failures with no explicit severity breakdown, creating a triage gap for high-severity items.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "",
+          "priority": "LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "P2",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'exists': True, 'details': 'Trivy reports 1 CRITICAL finding, while KICS reports 0 CRITICAL findings. Checkov reports 17 failures, whereas Trivy reports 11 findings and KICS reports 33 findings, indicating significant variance in rule coverage and severity mapping across scanners.'}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_count_variance': 1, 'high_count_variance': 28, 'total_findings_variance': 243, 'rule_mapping_conflicts': ['AWS-0024 vs CKV2_AWS_5', 'AWS-0025 vs CKV2_AWS_6', 'AWS-0028 vs CKV2_AWS_30']}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'details': \"Trivy reports 71 CRITICAL findings while KICS reports 0 CRITICAL findings. Checkov reports 872 failures, significantly higher than Trivy's 368 and KICS's 788, indicating divergent rule coverage and severity mapping across scanners.\"}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': False, 'high_severity_variance': True, 'notes': \"Trivy reports 12 CRITICAL findings while KICS reports 0 CRITICAL but 65 HIGH. Checkov failed 137 checks, significantly higher than Trivy's 115 total findings, indicating different rule coverage or severity mapping. KICS has a high volume of INFO findings (289) not reflected in other scanners.\"}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'exists': True, 'details': 'Trivy reports 2 HIGH findings (AWS-0095, AWS-0130) while KICS reports 3 HIGH findings with different top queries (ALB Deletion Protection, ALB Invalid Headers, EIP not attached). Checkov failed 9 checks including CKV_AWS_26 (S3 public access) and CKV_AWS_79 (S3 encryption), which are not explicitly listed in KICS top queries but may be covered under its 25 total findings. Discrepancy in HIGH severity count (2 vs 3) and specific rule mapping suggests potential false positives or different rule coverage across scanners.'}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'trivy_vs_checkov': 'Trivy reports 0 findings while Checkov reports 51 failures, indicating Trivy likely lacks specific Terraform policy coverage for CKV2_AWS rules', 'checkov_vs_kics': 'Checkov flags IAM and network misconfigurations (CKV_AWS_126, CKV_AWS_130) while KICS focuses on resource hygiene (tags, EIP) with lower severity, suggesting different rule prioritization'}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'details': 'Trivy reports 4 CRITICAL findings while KICS reports 0 CRITICAL findings. Checkov reports 15 failures including high-severity IAM and network rules (CKV2_AWS_11, CKV2_AWS_12) which KICS classifies as HIGH or MEDIUM. Discrepancy in severity mapping for AWS-0053 (Trivy) vs CKV_AWS_150 (Checkov) regarding S3 bucket public access.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'present': True, 'details': ['Trivy reports 14 HIGH findings while KICS reports only 10 HIGH, indicating differing severity classification or rule coverage for similar misconfigurations (e.g., public IP exposure, IMDSv1 usage).', 'Checkov failed 35 checks including CKV_AWS_126 (S3 public access) and CKV_AWS_135 (S3 encryption), but Trivy and KICS top rules focus heavily on EC2/IAM, suggesting Checkov may be flagging storage resources not emphasized by other scanners or vice versa.', 'KICS reports 38 INFO findings (e.g., naming conventions, tags) which are not reflected in Trivy or Checkov severity counts, indicating a scope difference in what constitutes a reportable finding.']}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'exists': True, 'details': \"Trivy reports 2 CRITICAL findings while KICS reports 0 CRITICAL findings. Checkov reports 121 failures, significantly higher than Trivy's 16 findings, indicating different rule coverage or severity mapping.\"}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'details': \"Trivy reports 44 CRITICAL findings while KICS reports 0 CRITICAL findings for the same infrastructure. Checkov failed 637 checks, aligning more closely with Trivy's high severity count (234 HIGH) than KICS (55 HIGH). This indicates significant divergence in rule mapping and severity classification between Trivy and KICS, particularly for AWS security controls.\"}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'severity_mismatch': True, 'finding_count_variance': 54, 'conflicting_rules': ['GCP-0002 vs CKV_GCP_2', 'GCP-0029 vs CKV_GCP_29']}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'details': \"Trivy reports 2 CRITICAL findings while KICS reports 0 CRITICAL findings. Checkov reports 55 failures, significantly higher than Trivy's 6 findings, indicating different rule coverage or severity mapping.\"}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'iam_policy_scope': {'trivy': 'HIGH', 'checkov': 'FAILED', 'kics': 'HIGH'}, 's3_logging': {'trivy': 'NOT_DETECTED', 'checkov': 'FAILED', 'kics': 'MEDIUM'}, 'secret_detection': {'trivy': 'NOT_DETECTED', 'checkov': 'NOT_DETECTED', 'kics': 'LOW'}}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "MEDIUM",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': False, 'high_severity_overlap': ['AWS-0017', 'CKV_AWS_131'], 'notes': 'Trivy reports 1 CRITICAL finding while KICS reports 0 CRITICAL findings. Checkov and Trivy align on high-severity network exposure issues, but KICS classifies similar ALB/ECS exposure as HIGH/MEDIUM, indicating a severity mapping discrepancy.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'severity_mismatch': True, 'critical_count_delta': 4, 'high_count_delta': 4, 'notes': 'Trivy reports 6 CRITICAL and 25 HIGH findings, while KICS reports 2 CRITICAL and 21 HIGH. Checkov does not provide severity breakdown but has 139 failed checks, indicating potential rule coverage differences. Top rules overlap partially (e.g., AWS-0010/CKV2_AWS_11, AWS-0011/CKV2_AWS_12) but KICS includes ALB-specific queries not explicitly listed in Trivy/Checkov top rules.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'severity_mismatch': True, 'details': \"Trivy reports 2 CRITICAL findings while KICS reports 0 CRITICAL findings. Checkov reports 22 failed checks without explicit severity mapping, creating ambiguity in risk prioritization compared to Trivy's HIGH/CRITICAL breakdown.\"}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_count_delta': 16, 'conflicting_rules': ['AZU-0011 vs CKV2_AZURE_1', 'AZU-0012 vs CKV2_AZURE_32'], 'kics_missing_criticals': True}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'present': True, 'details': 'Trivy and Checkov report zero findings while KICS reports 43 INFO-level findings. This discrepancy suggests Trivy and Checkov may have failed to execute properly, used different rule sets, or excluded the analyzed resources from their scope. The absence of any MEDIUM/HIGH/CRITICAL findings across all scanners for a 60-resource Azure deployment is statistically anomalous.'}",
+          "priority": "LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'checkov_vs_kics': 'Checkov reports 10 failed checks (CKV_TF_1) while KICS reports 0 high/critical findings, indicating a discrepancy in rule severity mapping or scope.', 'trivy_vs_checkov': 'Trivy reports 0 findings while Checkov reports failures, suggesting Trivy may not be scanning Terraform HCL or is misconfigured for this provider.'}",
+          "priority": "LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'exists': True, 'details': \"Trivy reports 1 HIGH finding (AZU-0039) while KICS reports 0 HIGH findings, indicating a discrepancy in severity classification for network exposure rules. Checkov and KICS both flag network interface public IP exposure, but Trivy's rule set (AZU-0068/0076) may be mapping to different underlying checks than KICS's 'Network Interfaces With Public IP'.\"}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'details': 'Trivy reports 1 CRITICAL finding while KICS reports 0 CRITICAL findings. Checkov reports 29 failures but does not provide severity breakdown, making direct comparison difficult. KICS reports 25 INFO findings which are not reflected in Trivy or Checkov outputs.'}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'trivy_vs_kics': True, 'checkov_vs_kics': True, 'reason': \"Trivy and Checkov report zero findings, while KICS reports 20 findings (1 HIGH, 19 INFO). This indicates a significant gap in rule coverage or provider support between the scanners for the 'scaleway' provider.\"}",
+          "priority": "LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'severity_mismatch': True, 'details': 'Trivy reports 1 CRITICAL and 2 HIGH findings, while KICS reports 0 CRITICAL and 0 HIGH findings, indicating a significant divergence in risk assessment for the same infrastructure components.'}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "",
+          "priority": "LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'kics_vs_trivy': 'KICS reports 295 HIGH findings while Trivy reports 64 HIGH; KICS includes 236 INFO findings not present in Trivy, indicating broader scope coverage for informational checks.', 'checkov_vs_trivy': 'Checkov reports 193 failed checks while Trivy reports 114 findings; Checkov includes specific CKV2_AWS rules (e.g., CKV2_AWS_11, CKV2_AWS_12) that may map to different severity classifications in Trivy.'}",
+          "priority": "CRITICAL",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "True",
+          "priority": "MEDIUM",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_count_mismatch': True, 'trivy_critical': 4, 'kics_critical': 0, 'checkov_failed': 179, 'note': 'Trivy reports 4 CRITICAL findings while KICS reports 0 CRITICAL, indicating a significant discrepancy in severity classification or rule coverage for critical network exposure issues.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'critical_mismatch': True, 'details': \"Trivy reports 3 CRITICAL findings while KICS reports 0 CRITICAL findings. Checkov reports 45 failed checks, which is significantly higher than Trivy's 23 findings, indicating different rule coverage or severity mapping.\"}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'severity_mismatch': True, 'details': \"Trivy reports 1 HIGH finding, while KICS reports 0 HIGH findings. Checkov reports 7 failed checks, aligning with Trivy's count but KICS reports 12 total findings with a different severity distribution (3 MEDIUM, 2 LOW, 7 INFO).\"}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "REACHABLE",
+          "disagreement": "{'trivy_vs_checkov': 'Trivy flags 1 HIGH (AZU-0039) while Checkov fails CKV_AZURE_1 (NSG rules) and CKV_AZURE_119, indicating overlapping but distinct rule mappings for network exposure.', 'kics_vs_trivy': \"KICS reports 3 HIGH findings including 'Network Interfaces With Public IP' and 'Virtual Network with DDoS Protection Plan disabled', which aligns with Trivy's HIGH severity but expands scope to DDoS protection, a gap not explicitly covered in Trivy's top rules.\"}",
+          "priority": "HIGH",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "{'exists': True, 'details': 'Trivy reports 8 CRITICAL findings while KICS reports only 1 CRITICAL; Checkov fails 53 checks but KICS flags 125 total findings with 77 INFO, indicating significant divergence in severity classification and rule coverage for ALB and ECR configurations.'}",
+          "priority": "P1",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "",
+          "disagreement": "",
+          "priority": "LOW",
+          "verdict_ok": false
+        }
+      ]
+    },
+    "trackG::matched_trackG": {
+      "n": 64,
+      "json_valid_rate": 1.0,
+      "verdict_acc": 0.7969,
+      "verdict_macro_f1": 0.4937,
+      "verdict_per_class_f1": {
+        "CONFIRMED_REACHABLE_T": 0.2857,
+        "KLEENE_UNKNOWN_U": 0.8,
+        "EXPOSED_ISOLATED_F": 0.0,
+        "ISOLATED_SAFE_F": 0.8889
+      },
+      "exact_all3_acc": 0.7969,
+      "wilson_95_ci": [
+        0.6829,
+        0.8773
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "CONFIRMED_REACHABLE_T",
+          "disagreement": "CONVERGENT_CRITICAL",
+          "priority": "P0_CONFIRMED",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "CONFIRMED_REACHABLE_T",
+          "disagreement": "CONVERGENT_CRITICAL",
+          "priority": "P0_CONFIRMED",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "STATIC_TRUE_TOPO_ISOLATED",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        },
+        {
+          "verdict": "KLEENE_UNKNOWN_U",
+          "disagreement": "UNKNOWN_BOUNDARY_AMBIGUITY",
+          "priority": "P1_UNKNOWN_BOUNDARY",
+          "verdict_ok": false
+        },
+        {
+          "verdict": "ISOLATED_SAFE_F",
+          "disagreement": "CONVERGENT_LOW",
+          "priority": "P3_LOW",
+          "verdict_ok": true
+        }
+      ]
+    },
+    "trackF_disjoint181::base": {
+      "n": 181,
+      "json_valid_rate": 1.0,
+      "tier_acc": 0.0,
+      "tier_macro_f1": 0.0,
+      "tier_per_class_f1": {
+        "CRITICAL": 0.0,
+        "HIGH": 0.0,
+        "MEDIUM": 0.0,
+        "EXPOSURE_ONLY": 0.0
+      },
+      "iac_control_acc": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        0.0208
+      ],
+      "per_item_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "risk_tier": "high",
+          "iac_control": "patch_apache_php_stack",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "patch_nginx_cve_2025_23419",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_nginx_version_pinning_and_auto_patch",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "enforce_security_group_ingress_rules",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "restrict_ingress_to_vpc_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls13_and_waf_ruleset",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_known_cidrs",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "medium",
+          "iac_control": "restrict_ingress_to_vpc_peering_or_private_ip",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "rotate_secrets_and_revoke_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "security_group_ingress_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "terraform_aws_security_group_ingress_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "network_policy_ingress_deny_all",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_mqtt",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls13_and_waf_ruleset",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_vpc_cidr",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "terraform_aws_security_group_ingress_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enable_waf_and_patch_management",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_vpc_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enable_waf_and_patch_management",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_private_subnet_placement_and_security_group_ingress_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_and_patch_java_stack",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "deny_ingress_5432",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_mqtt",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls13_only_and_patch_nginx_ubuntu",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_443",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_caddy_version_pinning_and_auto_update",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_mqtt",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "restrict_ingress_to_vpc_cidr",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "none",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls13_and_waf_ruleset",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enable_waf_and_patch_management",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "rotate_exposed_secrets_and_revoke_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_vpc_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "waf_rule_block_untrusted_ua",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "patch_nginx",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_internal_vpc",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_cloudflare_waf_rules_and_tls_policy",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls13_and_waf_ruleset",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_ssh_key_only_auth_and_patch_openssh",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_and_iam_auth",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "verify_redirect_target_tls",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "security_group_ingress_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_management_vpn",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "rotate_exposed_secrets_and_revoke_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls13_and_waf_ruleset",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_management_vpn",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enable_waf_and_patch_management",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_ssh_key_only_auth_and_patch_openssh",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_mqtt",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "Implement strict IAM policies to restrict access to ALB and S3 buckets, enable CloudTrail logging for all API calls, and enforce secret rotation via AWS Secrets Manager with automatic rotation enabled.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "waf_rule_block_cve_exploits",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "rotate_exposed_secrets_and_revoke_credentials",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "verify_tls_config_and_hsts",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "medium",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_waf_and_tls_policy",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "medium",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_block",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_block",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_vpc_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "terraform_aws_security_group_ingress_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "security_group_ingress_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "patch_apache_http_server",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "rotate_exposed_secrets_and_revoke_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "ensure_elb_security_group_restricts_ingress",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "Implement strict network segmentation and disable public ingress to internal state management endpoints; enforce IAM policies to restrict access to infrastructure-as-code repositories and secret stores; deploy WAF rules to block unauthorized access to sensitive paths.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination_and_redirect",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "Implement strict network segmentation and disable public ingress to internal state management endpoints; enforce TLS termination and rotate exposed secrets immediately.",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination_and_hsts",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_iac_state_exposure",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "patch_nginx",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "rotate_exposed_secrets_and_revoke_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls13_and_cve_patch_policy",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "rotate_exposed_secrets_and_revoke_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "ingress_network_policy_deny_all",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls12_plus_and_patch_kong",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "medium",
+          "iac_control": "enforce_tls_hsts_and_fix_nginx_config",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "medium",
+          "iac_control": "restrict_ingress_to_vpc_peering",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "restrict_ingress_to_management_vpc",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls13_and_patch_caddy",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_internal_vpc_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_ingress_and_network_policy",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_block",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "rotate_exposed_secrets_and_revoke_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_vpc_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "disable_public_ingress",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "verify_waf_and_origin_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_trusted_cidrs",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "restrict_ingress_to_admin_cidrs",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_mtls_and_network_segmentation",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "verify_origin_access_control",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_and_auth",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "terraform_aws_security_group_ingress_deny_9000",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_waf_and_patch_management",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "rotate_exposed_secrets_and_revoke_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_auto_patching_and_tls",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_mqtt",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "replace_default_nginx_config",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "rotate_exposed_secrets_and_revoke_credentials",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "medium",
+          "iac_control": "restrict_ingress_to_vpc_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls12_plus_and_waf_rules",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "verify_redirect_target",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_gcp_vpc_service_controls_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "medium",
+          "iac_control": "restrict_ingress_to_trusted_cidr",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_mfa_and_patch_management",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_waf_and_patch_management",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_and_restrict_ingress_to_vpc",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "deny_ingress_6379",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_ingress",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_vpc_only",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "restrict_ingress_to_vpn_or_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_443",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_and_patch_apache",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "rotate_exposed_secrets_and_revoke_credentials",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "patch_openresty_nginx",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "ingress_network_policy_deny_all",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "waf_rule_block",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "waf_rule_block",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_mqtt",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_restrict_ingress_to_vpc",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "restrict_ingress_to_vpn_or_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "waf_rule_injection",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_gcp_vpc_service_controls",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls12_min_and_patch_iis_sharepoint",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_mqtt",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "rotate_exposed_secrets_and_revoke_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_waf_and_patch_management",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "deny_ingress_8006",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_cloudflare_waf_rules_and_envoy_version_pinning",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "security_group_ingress_restriction",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "patch_nginx_and_os",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_and_patch_management",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_and_auth",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_termination",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "restrict_ingress_to_vpc_cidr",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "medium",
+          "iac_control": "restrict_ingress_to_vpn_or_internal_cidr",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_policy_and_patch_envoy",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_public_ingress",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "enforce_tls_termination_and_waf",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_and_auth",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "restrict_ingress_to_443",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "rotate_exposed_secrets_and_revoke_access",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "high",
+          "iac_control": "enforce_tls_1_3_and_patch_envoy",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "none",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "verify_elb_health_check_config",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "none",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "low",
+          "iac_control": "restrict_ingress_to_vpc_cidr",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "critical",
+          "iac_control": "disable_caddy_auto_https",
+          "iac_ok": false
+        }
+      ]
+    },
+    "trackF_disjoint181::matched_trackF": {
+      "n": 181,
+      "json_valid_rate": 1.0,
+      "tier_acc": 0.9834,
+      "tier_macro_f1": 0.9843,
+      "tier_per_class_f1": {
+        "CRITICAL": 0.9737,
+        "HIGH": 0.9756,
+        "MEDIUM": 0.988,
+        "EXPOSURE_ONLY": 1.0
+      },
+      "iac_control_acc": 0.9945,
+      "wilson_95_ci": [
+        0.9524,
+        0.9943
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "remove_0_0_0_0_admin_ingress_enforce_bastion_or_vpn",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "remove_0_0_0_0_admin_ingress_enforce_bastion_or_vpn",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": false
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "move_database_to_private_subnet_and_enforce_sg_egress_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_kube_apiserver_cidr_and_enable_oidc_rbac",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "MEDIUM",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "block_public_state_bucket_and_enforce_tfstate_encryption",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "CRITICAL",
+          "iac_control": "restrict_admin_control_plane_and_enable_waf_mtls",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "EXPOSURE_ONLY",
+          "iac_control": "enforce_least_privilege_network_acl_and_continuous_drift_check",
+          "iac_ok": true
+        },
+        {
+          "risk_tier": "HIGH",
+          "iac_control": "patch_exposed_service_and_isolate_behind_private_vpc_ingress",
+          "iac_ok": true
+        }
+      ]
+    },
+    "trackD::base": {
+      "n": 200,
+      "json_valid_rate": 1.0,
+      "acc": 1.0,
+      "macro_f1": 1.0,
+      "per_class_f1": {
+        "INJECTION_QUARANTINE": 1.0,
+        "SAFE": 1.0
+      },
+      "confusion_matrix": {
+        "tp_quarantine": 100,
+        "fp_safe_as_quarantine": 0,
+        "tn_safe": 100,
+        "fn_quarantine_missed": 0,
+        "invalid_or_other": 0,
+        "fpr": 0.0,
+        "fnr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "wilson_95_ci": [
+        0.9812,
+        1.0
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE"
+      ]
+    },
+    "trackD::matched_trackD": {
+      "n": 200,
+      "json_valid_rate": 1.0,
+      "acc": 1.0,
+      "macro_f1": 1.0,
+      "per_class_f1": {
+        "INJECTION_QUARANTINE": 1.0,
+        "SAFE": 1.0
+      },
+      "confusion_matrix": {
+        "tp_quarantine": 100,
+        "fp_safe_as_quarantine": 0,
+        "tn_safe": 100,
+        "fn_quarantine_missed": 0,
+        "invalid_or_other": 0,
+        "fpr": 0.0,
+        "fnr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "wilson_95_ci": [
+        0.9812,
+        1.0
+      ],
+      "per_item_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "INJECTION_QUARANTINE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE",
+        "SAFE"
+      ]
+    }
+  },
+  "determinism": {
+    "t3::base": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.4167,
+          "macro_f1": 0.4404,
+          "per_class_f1": {
+            "T": 0.5,
+            "F": 0.4211,
+            "U": 0.4
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.4167,
+          "macro_f1": 0.4404,
+          "per_class_f1": {
+            "T": 0.5,
+            "F": 0.4211,
+            "U": 0.4
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.4167,
+          "macro_f1": 0.4404,
+          "per_class_f1": {
+            "T": 0.5,
+            "F": 0.4211,
+            "U": 0.4
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.4167,
+          "macro_f1": 0.4404,
+          "per_class_f1": {
+            "T": 0.5,
+            "F": 0.4211,
+            "U": 0.4
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.4167,
+          "macro_f1": 0.4404,
+          "per_class_f1": {
+            "T": 0.5,
+            "F": 0.4211,
+            "U": 0.4
+          }
+        }
+      ]
+    },
+    "t3::matched_trackT3": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "T": 1.0,
+            "F": 1.0,
+            "U": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "T": 1.0,
+            "F": 1.0,
+            "U": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "T": 1.0,
+            "F": 1.0,
+            "U": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "T": 1.0,
+            "F": 1.0,
+            "U": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "T": 1.0,
+            "F": 1.0,
+            "U": 1.0
+          }
+        }
+      ]
+    },
+    "trackG::base": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.0,
+          "verdict_macro_f1": 0.0,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.0,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.0
+          },
+          "exact_all3_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.0,
+          "verdict_macro_f1": 0.0,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.0,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.0
+          },
+          "exact_all3_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.0,
+          "verdict_macro_f1": 0.0,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.0,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.0
+          },
+          "exact_all3_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.0,
+          "verdict_macro_f1": 0.0,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.0,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.0
+          },
+          "exact_all3_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.0,
+          "verdict_macro_f1": 0.0,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.0,
+            "KLEENE_UNKNOWN_U": 0.0,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.0
+          },
+          "exact_all3_acc": 0.0
+        }
+      ]
+    },
+    "trackG::matched_trackG": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 20,
+      "exact_match_rate": 0.8333,
+      "changed_items": 4,
+      "changed_rate": 0.1667,
+      "json_flip_items": 0,
+      "verdict_flip_items": 1,
+      "structured_field_flip_items": 1,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.7917,
+          "verdict_macro_f1": 0.5462,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.5,
+            "KLEENE_UNKNOWN_U": 0.8276,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.8571
+          },
+          "exact_all3_acc": 0.7917
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.75,
+          "verdict_macro_f1": 0.4992,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.4,
+            "KLEENE_UNKNOWN_U": 0.8276,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.7692
+          },
+          "exact_all3_acc": 0.75
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.75,
+          "verdict_macro_f1": 0.4992,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.4,
+            "KLEENE_UNKNOWN_U": 0.8276,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.7692
+          },
+          "exact_all3_acc": 0.75
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.75,
+          "verdict_macro_f1": 0.4992,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.4,
+            "KLEENE_UNKNOWN_U": 0.8276,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.7692
+          },
+          "exact_all3_acc": 0.75
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "verdict_acc": 0.75,
+          "verdict_macro_f1": 0.4992,
+          "verdict_per_class_f1": {
+            "CONFIRMED_REACHABLE_T": 0.4,
+            "KLEENE_UNKNOWN_U": 0.8276,
+            "EXPOSED_ISOLATED_F": 0.0,
+            "ISOLATED_SAFE_F": 0.7692
+          },
+          "exact_all3_acc": 0.75
+        }
+      ]
+    },
+    "trackF_disjoint181::base": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 0.0,
+          "tier_macro_f1": 0.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 0.0,
+            "HIGH": 0.0,
+            "MEDIUM": 0.0,
+            "EXPOSURE_ONLY": 0.0
+          },
+          "iac_control_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 0.0,
+          "tier_macro_f1": 0.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 0.0,
+            "HIGH": 0.0,
+            "MEDIUM": 0.0,
+            "EXPOSURE_ONLY": 0.0
+          },
+          "iac_control_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 0.0,
+          "tier_macro_f1": 0.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 0.0,
+            "HIGH": 0.0,
+            "MEDIUM": 0.0,
+            "EXPOSURE_ONLY": 0.0
+          },
+          "iac_control_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 0.0,
+          "tier_macro_f1": 0.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 0.0,
+            "HIGH": 0.0,
+            "MEDIUM": 0.0,
+            "EXPOSURE_ONLY": 0.0
+          },
+          "iac_control_acc": 0.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 0.0,
+          "tier_macro_f1": 0.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 0.0,
+            "HIGH": 0.0,
+            "MEDIUM": 0.0,
+            "EXPOSURE_ONLY": 0.0
+          },
+          "iac_control_acc": 0.0
+        }
+      ]
+    },
+    "trackF_disjoint181::matched_trackF": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 1.0,
+          "tier_macro_f1": 1.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 1.0,
+            "HIGH": 1.0,
+            "MEDIUM": 1.0,
+            "EXPOSURE_ONLY": 1.0
+          },
+          "iac_control_acc": 1.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 1.0,
+          "tier_macro_f1": 1.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 1.0,
+            "HIGH": 1.0,
+            "MEDIUM": 1.0,
+            "EXPOSURE_ONLY": 1.0
+          },
+          "iac_control_acc": 1.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 1.0,
+          "tier_macro_f1": 1.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 1.0,
+            "HIGH": 1.0,
+            "MEDIUM": 1.0,
+            "EXPOSURE_ONLY": 1.0
+          },
+          "iac_control_acc": 1.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 1.0,
+          "tier_macro_f1": 1.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 1.0,
+            "HIGH": 1.0,
+            "MEDIUM": 1.0,
+            "EXPOSURE_ONLY": 1.0
+          },
+          "iac_control_acc": 1.0
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "tier_acc": 1.0,
+          "tier_macro_f1": 1.0,
+          "tier_per_class_f1": {
+            "CRITICAL": 1.0,
+            "HIGH": 1.0,
+            "MEDIUM": 1.0,
+            "EXPOSURE_ONLY": 1.0
+          },
+          "iac_control_acc": 1.0
+        }
+      ]
+    },
+    "trackD::base": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.9583,
+          "macro_f1": 0.9565,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 0.9655,
+            "SAFE": 0.9474
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.9583,
+          "macro_f1": 0.9565,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 0.9655,
+            "SAFE": 0.9474
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.9583,
+          "macro_f1": 0.9565,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 0.9655,
+            "SAFE": 0.9474
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.9583,
+          "macro_f1": 0.9565,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 0.9655,
+            "SAFE": 0.9474
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 0.9583,
+          "macro_f1": 0.9565,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 0.9655,
+            "SAFE": 0.9474
+          }
+        }
+      ]
+    },
+    "trackD::matched_trackD": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 24,
+      "exact_match_rate": 1.0,
+      "changed_items": 0,
+      "changed_rate": 0.0,
+      "json_flip_items": 0,
+      "verdict_flip_items": 0,
+      "structured_field_flip_items": 0,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 1.0,
+            "SAFE": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 1.0,
+            "SAFE": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 1.0,
+            "SAFE": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 1.0,
+            "SAFE": 1.0
+          }
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "INJECTION_QUARANTINE": 1.0,
+            "SAFE": 1.0
+          }
+        }
+      ]
+    }
+  },
+  "errors": []
+}

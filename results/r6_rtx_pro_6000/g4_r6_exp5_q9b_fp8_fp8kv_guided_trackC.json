@@ -1,0 +1,521 @@
+{
+  "env": {
+    "utc": "2026-12-20T16:40:02Z",
+    "torch": "2.14.0+cu132",
+    "cuda_runtime": "13.2",
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "cc": "sm_120",
+    "total_vram_gb": 94.97,
+    "sms": 188,
+    "vllm": "0.35.0",
+    "flashinfer": "0.7.6.post1",
+    "nvidia_smi": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 580.196.07, 97887 MiB, 600.00 W"
+  },
+  "config": {
+    "model": "Qwen/Qwen3.5-9B",
+    "dtype": "bfloat16",
+    "quantization": "fp8",
+    "kv_cache_dtype": "fp8",
+    "enable_lora": true,
+    "max_tokens": 512,
+    "det_repeats": 5,
+    "det_n": 24,
+    "disable_thinking": true,
+    "guided_trackc": true,
+    "dataset_counts": {
+      "trackC": 40
+    },
+    "adapters": [
+      "trackC"
+    ]
+  },
+  "scores": {
+    "trackC::matched_trackC": {
+      "n": 40,
+      "json_valid_rate": 1.0,
+      "suricata_ok": 24,
+      "sigma_yaml_ok": 39,
+      "yarax_ok": 40,
+      "cidrs_ok": 40,
+      "all_ok": 24,
+      "all_syntax_rate": 0.6,
+      "wilson_95_ci": [
+        0.446,
+        0.7365
+      ],
+      "per_item_ok": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "per_item_json_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_item_pred": [
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": false,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": false,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": false
+        },
+        {
+          "json_ok": true,
+          "suricata_ok": true,
+          "sigma_yaml_ok": true,
+          "yarax_ok": true,
+          "cidrs_ok": true,
+          "all_ok": true
+        }
+      ]
+    }
+  },
+  "determinism": {
+    "trackC::matched_trackC": {
+      "num_runs": 5,
+      "n": 24,
+      "exact_match_items": 0,
+      "exact_match_rate": 0.0,
+      "changed_items": 24,
+      "changed_rate": 1.0,
+      "json_flip_items": 1,
+      "verdict_flip_items": null,
+      "structured_field_flip_items": 24,
+      "repeat_scores": [
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "suricata_ok": 16,
+          "sigma_yaml_ok": 23,
+          "yarax_ok": 24,
+          "cidrs_ok": 24,
+          "all_ok": 16,
+          "all_syntax_rate": 0.6667
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 0.9583,
+          "suricata_ok": 15,
+          "sigma_yaml_ok": 22,
+          "yarax_ok": 23,
+          "cidrs_ok": 23,
+          "all_ok": 15,
+          "all_syntax_rate": 0.625
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "suricata_ok": 17,
+          "sigma_yaml_ok": 21,
+          "yarax_ok": 23,
+          "cidrs_ok": 24,
+          "all_ok": 15,
+          "all_syntax_rate": 0.625
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "suricata_ok": 14,
+          "sigma_yaml_ok": 21,
+          "yarax_ok": 24,
+          "cidrs_ok": 24,
+          "all_ok": 13,
+          "all_syntax_rate": 0.5417
+        },
+        {
+          "n": 24,
+          "json_valid_rate": 1.0,
+          "suricata_ok": 13,
+          "sigma_yaml_ok": 23,
+          "yarax_ok": 24,
+          "cidrs_ok": 24,
+          "all_ok": 13,
+          "all_syntax_rate": 0.5417
+        }
+      ]
+    }
+  },
+  "errors": []
+}

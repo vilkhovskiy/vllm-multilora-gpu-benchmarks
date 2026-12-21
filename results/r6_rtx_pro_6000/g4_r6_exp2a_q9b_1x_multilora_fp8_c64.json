@@ -1,0 +1,543 @@
+{
+  "env": {
+    "utc": "2026-12-20T18:02:51Z",
+    "torch": "2.14.0+cu132",
+    "cuda_runtime": "13.2",
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "cc": "sm_120",
+    "total_vram_gb": 94.97,
+    "sms": 188,
+    "vllm": "0.35.0",
+    "flashinfer": "0.7.6.post1",
+    "nvidia_smi": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 580.196.07, 97887 MiB, 600.00 W"
+  },
+  "model": "Qwen/Qwen3.5-9B",
+  "mode": "multi_lora",
+  "label": "g4_r6_exp2a_q9b_1x_multilora_fp8_c64",
+  "hourly_usd": 4.5,
+  "context_tokens": 2048,
+  "shared_prefix_tokens": 1024,
+  "num_episodes": 64,
+  "max_retries": 0,
+  "disable_thinking": true,
+  "tool_parser_buffering": false,
+  "routes": {
+    "trackD": {
+      "port": 8000,
+      "model": "lora_trackD"
+    },
+    "trackC": {
+      "port": 8000,
+      "model": "lora_trackC"
+    },
+    "trackF": {
+      "port": 8000,
+      "model": "lora_trackF"
+    },
+    "trackG": {
+      "port": 8000,
+      "model": "lora_trackG"
+    }
+  },
+  "sweeps": [
+    {
+      "concurrency": 1,
+      "solved": 55,
+      "total": 64,
+      "solve_rate": 0.8594,
+      "per_agent": {
+        "trackD": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0514,
+          "ttft_p95_s": 0.0595,
+          "e2e_p50_s": 0.2417,
+          "e2e_p95_s": 0.527,
+          "pure_dec_p50": 107.8198,
+          "sla_both_pure": 1.0
+        },
+        "trackC": {
+          "solved": "7/16",
+          "calls": 16,
+          "ttft_p50_s": 0.054,
+          "ttft_p95_s": 0.0881,
+          "e2e_p50_s": 3.0172,
+          "e2e_p95_s": 3.6224,
+          "pure_dec_p50": 107.6252,
+          "sla_both_pure": 0.4375
+        },
+        "trackF": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0514,
+          "ttft_p95_s": 0.0585,
+          "e2e_p50_s": 1.375,
+          "e2e_p95_s": 1.7078,
+          "pure_dec_p50": 107.6423,
+          "sla_both_pure": 1.0
+        },
+        "trackG": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0514,
+          "ttft_p95_s": 0.0586,
+          "e2e_p50_s": 0.7339,
+          "e2e_p95_s": 1.0873,
+          "pure_dec_p50": 107.6793,
+          "sla_both_pure": 1.0
+        }
+      },
+      "calls": 64,
+      "prompt_tokens": 135055,
+      "completion_tokens": 9154,
+      "wall_s": 88.036,
+      "out_tok_s": 103.98,
+      "goodput_ep_per_min": 37.485,
+      "cost_per_1000_solved_usd": 2.0008,
+      "client_ttft_p50_s": 0.0515,
+      "client_ttft_p95_s": 0.0795,
+      "e2e_p50_s": 0.9568,
+      "e2e_p95_s": 3.304,
+      "pure_decode_tps_p50": 107.6718,
+      "pure_decode_tps_p05": 107.1525,
+      "srv_decode_min_port_tok_s": 107.53,
+      "srv_decode_max_port_tok_s": 107.53,
+      "sla_ttft_pass_rate": 0.8594,
+      "sla_decode_pure_pass_rate": 0.8594,
+      "sla_both_pure_pass_rate": 0.8594,
+      "cache_reset_by_port": {
+        "8000": false
+      },
+      "peak_vram_gb": 82.872,
+      "errors": [],
+      "metrics_by_port": {
+        "8000": {
+          "prefix_hits_delta": 64192.0,
+          "prefix_queries_delta": 135055.0,
+          "prefix_cache_hit_rate": 0.4753,
+          "srv_mean_ttft_s": 0.0536,
+          "srv_mean_itl_ms": 9.3,
+          "preemptions_delta": 0.0,
+          "kv_cache_usage_end": 0.0,
+          "srv_decode_tok_s": 107.53
+        }
+      }
+    },
+    {
+      "concurrency": 4,
+      "solved": 56,
+      "total": 64,
+      "solve_rate": 0.875,
+      "per_agent": {
+        "trackD": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0632,
+          "ttft_p95_s": 0.1455,
+          "e2e_p50_s": 0.2952,
+          "e2e_p95_s": 0.7041,
+          "pure_dec_p50": 101.9581,
+          "sla_both_pure": 1.0
+        },
+        "trackC": {
+          "solved": "8/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0657,
+          "ttft_p95_s": 0.181,
+          "e2e_p50_s": 3.5197,
+          "e2e_p95_s": 4.2868,
+          "pure_dec_p50": 97.3354,
+          "sla_both_pure": 0.5
+        },
+        "trackF": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0628,
+          "ttft_p95_s": 0.1245,
+          "e2e_p50_s": 1.6887,
+          "e2e_p95_s": 2.6773,
+          "pure_dec_p50": 98.4001,
+          "sla_both_pure": 1.0
+        },
+        "trackG": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0628,
+          "ttft_p95_s": 0.1389,
+          "e2e_p50_s": 0.7623,
+          "e2e_p95_s": 1.2561,
+          "pure_dec_p50": 103.4844,
+          "sla_both_pure": 1.0
+        }
+      },
+      "calls": 64,
+      "prompt_tokens": 135055,
+      "completion_tokens": 9843,
+      "wall_s": 27.696,
+      "out_tok_s": 355.4,
+      "goodput_ep_per_min": 121.318,
+      "cost_per_1000_solved_usd": 0.6182,
+      "client_ttft_p50_s": 0.0633,
+      "client_ttft_p95_s": 0.149,
+      "e2e_p50_s": 1.1062,
+      "e2e_p95_s": 4.0441,
+      "pure_decode_tps_p50": 98.8273,
+      "pure_decode_tps_p05": 87.7292,
+      "srv_decode_min_port_tok_s": 97.77,
+      "srv_decode_max_port_tok_s": 97.77,
+      "sla_ttft_pass_rate": 0.875,
+      "sla_decode_pure_pass_rate": 0.875,
+      "sla_both_pure_pass_rate": 0.875,
+      "cache_reset_by_port": {
+        "8000": false
+      },
+      "peak_vram_gb": 83.362,
+      "errors": [],
+      "metrics_by_port": {
+        "8000": {
+          "prefix_hits_delta": 64192.0,
+          "prefix_queries_delta": 135055.0,
+          "prefix_cache_hit_rate": 0.4753,
+          "srv_mean_ttft_s": 0.0808,
+          "srv_mean_itl_ms": 10.228,
+          "preemptions_delta": 0.0,
+          "kv_cache_usage_end": 0.0,
+          "srv_decode_tok_s": 97.77
+        }
+      }
+    },
+    {
+      "concurrency": 8,
+      "solved": 55,
+      "total": 64,
+      "solve_rate": 0.8594,
+      "per_agent": {
+        "trackD": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0644,
+          "ttft_p95_s": 0.4223,
+          "e2e_p50_s": 0.6366,
+          "e2e_p95_s": 0.7633,
+          "pure_dec_p50": 90.5472,
+          "sla_both_pure": 1.0
+        },
+        "trackC": {
+          "solved": "7/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0672,
+          "ttft_p95_s": 0.3272,
+          "e2e_p50_s": 3.8749,
+          "e2e_p95_s": 4.9304,
+          "pure_dec_p50": 84.6339,
+          "sla_both_pure": 0.4375
+        },
+        "trackF": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0641,
+          "ttft_p95_s": 0.1609,
+          "e2e_p50_s": 1.8099,
+          "e2e_p95_s": 2.1518,
+          "pure_dec_p50": 85.1238,
+          "sla_both_pure": 1.0
+        },
+        "trackG": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0638,
+          "ttft_p95_s": 0.3193,
+          "e2e_p50_s": 0.9641,
+          "e2e_p95_s": 1.4062,
+          "pure_dec_p50": 87.5935,
+          "sla_both_pure": 1.0
+        }
+      },
+      "calls": 64,
+      "prompt_tokens": 135055,
+      "completion_tokens": 9382,
+      "wall_s": 15.647,
+      "out_tok_s": 599.6,
+      "goodput_ep_per_min": 210.903,
+      "cost_per_1000_solved_usd": 0.3556,
+      "client_ttft_p50_s": 0.0644,
+      "client_ttft_p95_s": 0.3946,
+      "e2e_p50_s": 1.2885,
+      "e2e_p95_s": 4.5149,
+      "pure_decode_tps_p50": 86.1726,
+      "pure_decode_tps_p05": 78.201,
+      "srv_decode_min_port_tok_s": 86.18,
+      "srv_decode_max_port_tok_s": 86.18,
+      "sla_ttft_pass_rate": 0.8594,
+      "sla_decode_pure_pass_rate": 0.8594,
+      "sla_both_pure_pass_rate": 0.8594,
+      "cache_reset_by_port": {
+        "8000": false
+      },
+      "peak_vram_gb": 83.362,
+      "errors": [],
+      "metrics_by_port": {
+        "8000": {
+          "prefix_hits_delta": 64192.0,
+          "prefix_queries_delta": 135055.0,
+          "prefix_cache_hit_rate": 0.4753,
+          "srv_mean_ttft_s": 0.1008,
+          "srv_mean_itl_ms": 11.603,
+          "preemptions_delta": 0.0,
+          "kv_cache_usage_end": 0.0,
+          "srv_decode_tok_s": 86.18
+        }
+      }
+    },
+    {
+      "concurrency": 16,
+      "solved": 55,
+      "total": 64,
+      "solve_rate": 0.8594,
+      "per_agent": {
+        "trackD": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.1014,
+          "ttft_p95_s": 0.5422,
+          "e2e_p50_s": 0.6201,
+          "e2e_p95_s": 1.0244,
+          "pure_dec_p50": 69.4212,
+          "sla_both_pure": 0.9375
+        },
+        "trackC": {
+          "solved": "7/16",
+          "calls": 16,
+          "ttft_p50_s": 0.1004,
+          "ttft_p95_s": 0.7125,
+          "e2e_p50_s": 5.0288,
+          "e2e_p95_s": 6.3954,
+          "pure_dec_p50": 71.7448,
+          "sla_both_pure": 0.4375
+        },
+        "trackF": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.067,
+          "ttft_p95_s": 0.7117,
+          "e2e_p50_s": 1.8088,
+          "e2e_p95_s": 2.2354,
+          "pure_dec_p50": 71.6368,
+          "sla_both_pure": 1.0
+        },
+        "trackG": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.0672,
+          "ttft_p95_s": 0.7131,
+          "e2e_p50_s": 1.1497,
+          "e2e_p95_s": 2.076,
+          "pure_dec_p50": 69.1989,
+          "sla_both_pure": 1.0
+        }
+      },
+      "calls": 64,
+      "prompt_tokens": 135119,
+      "completion_tokens": 9199,
+      "wall_s": 10.131,
+      "out_tok_s": 908.0,
+      "goodput_ep_per_min": 325.732,
+      "cost_per_1000_solved_usd": 0.2303,
+      "client_ttft_p50_s": 0.0812,
+      "client_ttft_p95_s": 0.7121,
+      "e2e_p50_s": 1.5234,
+      "e2e_p95_s": 5.7378,
+      "pure_decode_tps_p50": 71.6365,
+      "pure_decode_tps_p05": 47.052,
+      "srv_decode_min_port_tok_s": 72.69,
+      "srv_decode_max_port_tok_s": 72.69,
+      "sla_ttft_pass_rate": 0.8594,
+      "sla_decode_pure_pass_rate": 0.8438,
+      "sla_both_pure_pass_rate": 0.8438,
+      "cache_reset_by_port": {
+        "8000": false
+      },
+      "peak_vram_gb": 83.7,
+      "errors": [],
+      "metrics_by_port": {
+        "8000": {
+          "prefix_hits_delta": 64192.0,
+          "prefix_queries_delta": 135119.0,
+          "prefix_cache_hit_rate": 0.4751,
+          "srv_mean_ttft_s": 0.193,
+          "srv_mean_itl_ms": 13.757,
+          "preemptions_delta": 0.0,
+          "kv_cache_usage_end": 0.0,
+          "srv_decode_tok_s": 72.69
+        }
+      }
+    },
+    {
+      "concurrency": 32,
+      "solved": 60,
+      "total": 64,
+      "solve_rate": 0.9375,
+      "per_agent": {
+        "trackD": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.1462,
+          "ttft_p95_s": 1.2021,
+          "e2e_p50_s": 1.2371,
+          "e2e_p95_s": 1.9658,
+          "pure_dec_p50": 46.7572,
+          "sla_both_pure": 0.875
+        },
+        "trackC": {
+          "solved": "12/16",
+          "calls": 16,
+          "ttft_p50_s": 0.2607,
+          "ttft_p95_s": 1.2111,
+          "e2e_p50_s": 5.0989,
+          "e2e_p95_s": 6.7154,
+          "pure_dec_p50": 69.1328,
+          "sla_both_pure": 0.75
+        },
+        "trackF": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.2603,
+          "ttft_p95_s": 1.2024,
+          "e2e_p50_s": 2.2169,
+          "e2e_p95_s": 4.3291,
+          "pure_dec_p50": 52.1868,
+          "sla_both_pure": 1.0
+        },
+        "trackG": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 0.2381,
+          "ttft_p95_s": 1.2109,
+          "e2e_p50_s": 2.1881,
+          "e2e_p95_s": 3.1034,
+          "pure_dec_p50": 48.4384,
+          "sla_both_pure": 1.0
+        }
+      },
+      "calls": 64,
+      "prompt_tokens": 135119,
+      "completion_tokens": 8927,
+      "wall_s": 7.382,
+      "out_tok_s": 1209.35,
+      "goodput_ep_per_min": 487.698,
+      "cost_per_1000_solved_usd": 0.1538,
+      "client_ttft_p50_s": 0.1672,
+      "client_ttft_p95_s": 1.2029,
+      "e2e_p50_s": 2.2412,
+      "e2e_p95_s": 6.2887,
+      "pure_decode_tps_p50": 53.0631,
+      "pure_decode_tps_p05": 30.5945,
+      "srv_decode_min_port_tok_s": 60.48,
+      "srv_decode_max_port_tok_s": 60.48,
+      "sla_ttft_pass_rate": 0.9375,
+      "sla_decode_pure_pass_rate": 0.9062,
+      "sla_both_pure_pass_rate": 0.9062,
+      "cache_reset_by_port": {
+        "8000": false
+      },
+      "peak_vram_gb": 84.075,
+      "errors": [],
+      "metrics_by_port": {
+        "8000": {
+          "prefix_hits_delta": 64192.0,
+          "prefix_queries_delta": 135119.0,
+          "prefix_cache_hit_rate": 0.4751,
+          "srv_mean_ttft_s": 0.4924,
+          "srv_mean_itl_ms": 16.535,
+          "preemptions_delta": 0.0,
+          "kv_cache_usage_end": 0.0,
+          "srv_decode_tok_s": 60.48
+        }
+      }
+    },
+    {
+      "concurrency": 64,
+      "solved": 58,
+      "total": 64,
+      "solve_rate": 0.9062,
+      "per_agent": {
+        "trackD": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 1.4485,
+          "ttft_p95_s": 2.3041,
+          "e2e_p50_s": 2.5656,
+          "e2e_p95_s": 3.0725,
+          "pure_dec_p50": 22.9357,
+          "sla_both_pure": 0.1875
+        },
+        "trackC": {
+          "solved": "10/16",
+          "calls": 16,
+          "ttft_p50_s": 1.3199,
+          "ttft_p95_s": 2.3022,
+          "e2e_p50_s": 6.2557,
+          "e2e_p95_s": 6.7686,
+          "pure_dec_p50": 67.8989,
+          "sla_both_pure": 0.5
+        },
+        "trackF": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 1.4486,
+          "ttft_p95_s": 2.3036,
+          "e2e_p50_s": 4.1785,
+          "e2e_p95_s": 4.8598,
+          "pure_dec_p50": 51.4878,
+          "sla_both_pure": 0.6875
+        },
+        "trackG": {
+          "solved": "16/16",
+          "calls": 16,
+          "ttft_p50_s": 1.4487,
+          "ttft_p95_s": 2.1331,
+          "e2e_p50_s": 3.312,
+          "e2e_p95_s": 3.9989,
+          "pure_dec_p50": 39.2779,
+          "sla_both_pure": 0.6875
+        }
+      },
+      "calls": 64,
+      "prompt_tokens": 135119,
+      "completion_tokens": 9407,
+      "wall_s": 6.83,
+      "out_tok_s": 1377.22,
+      "goodput_ep_per_min": 509.484,
+      "cost_per_1000_solved_usd": 0.1472,
+      "client_ttft_p50_s": 1.321,
+      "client_ttft_p95_s": 2.3039,
+      "e2e_p50_s": 3.5833,
+      "e2e_p95_s": 6.6679,
+      "pure_decode_tps_p50": 48.344,
+      "pure_decode_tps_p05": 12.6403,
+      "srv_decode_min_port_tok_s": 53.34,
+      "srv_decode_max_port_tok_s": 53.34,
+      "sla_ttft_pass_rate": 0.6719,
+      "sla_decode_pure_pass_rate": 0.75,
+      "sla_both_pure_pass_rate": 0.5156,
+      "cache_reset_by_port": {
+        "8000": false
+      },
+      "peak_vram_gb": 84.077,
+      "errors": [],
+      "metrics_by_port": {
+        "8000": {
+          "prefix_hits_delta": 64192.0,
+          "prefix_queries_delta": 135119.0,
+          "prefix_cache_hit_rate": 0.4751,
+          "srv_mean_ttft_s": 1.3717,
+          "srv_mean_itl_ms": 18.746,
+          "preemptions_delta": 0.0,
+          "kv_cache_usage_end": 0.0,
+          "srv_decode_tok_s": 53.34
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "base_model": "cyankiwi/Qwen3.5-9B-AWQ-4bit",
+  "lora_model": "lora_trackD",
+  "lora_path": null,
+  "base": {
+    "text": "{\n  \"verdict\": \"CRITICAL\"\n}",
+    "top0_logprobs": [
+      {
+        "token": "{",
+        "logprob": -0.054777
+      },
+      {
+        "token": "{\"",
+        "logprob": -2.945402
+      },
+      {
+        "token": "```",
+        "logprob": -8.226652
+      },
+      {
+        "token": "{l",
+        "logprob": -9.179777
+      },
+      {
+        "token": "{'",
+        "logprob": -9.195402
+      }
+    ]
+  },
+  "lora": {
+    "text": "{\"verdict\": \"control_plane_compromise\"",
+    "top0_logprobs": [
+      {
+        "token": "{\"",
+        "logprob": -0.000184
+      },
+      {
+        "token": "{",
+        "logprob": -10.523622
+      },
+      {
+        "token": "2",
+        "logprob": -11.164247
+      },
+      {
+        "token": "1",
+        "logprob": -11.273622
+      },
+      {
+        "token": "{'",
+        "logprob": -12.132997
+      }
+    ]
+  },
+  "text_diff": true,
+  "top0_tokens_diff": true,
+  "max_shared_logprob_delta": 10.468845,
+  "logprobs_diff": true,
+  "is_silent_noop": false
+}

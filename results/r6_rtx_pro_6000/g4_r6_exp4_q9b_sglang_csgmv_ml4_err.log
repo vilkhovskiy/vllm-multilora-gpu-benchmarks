@@ -1,0 +1,60 @@
+    scheduler = Scheduler(server_args, port_args)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/managers/scheduler.py", line 685, in __init__
+    self.init_model_worker()
+  File "/sgl-workspace/sglang/python/sglang/srt/managers/scheduler.py", line 1333, in init_model_worker
+    self.init_tp_model_worker()
+  File "/sgl-workspace/sglang/python/sglang/srt/managers/scheduler.py", line 1208, in init_tp_model_worker
+    self.tp_worker = TpModelWorker(**worker_kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/managers/tp_worker.py", line 345, in __init__
+    self._init_model_runner()
+  File "/sgl-workspace/sglang/python/sglang/srt/managers/tp_worker.py", line 518, in _init_model_runner
+    self._model_runner = ModelRunner(
+                         ^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/model_runner.py", line 598, in __init__
+    self.initialize()
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/model_runner.py", line 868, in initialize
+    self._prepare_loaded_model()
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/model_runner.py", line 377, in wrapper
+    return method(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/model_runner.py", line 895, in _prepare_loaded_model
+    self.maybe_init_lora_manager()
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/model_runner.py", line 1009, in maybe_init_lora_manager
+    self.init_lora_manager()
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/model_runner.py", line 1816, in init_lora_manager
+    self.lora_manager = LoRAManager(
+                        ^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/lora/lora_manager.py", line 146, in __init__
+    self.init_state(
+  File "/sgl-workspace/sglang/python/sglang/srt/lora/lora_manager.py", line 792, in init_state
+    self.init_memory_pool()
+  File "/sgl-workspace/sglang/python/sglang/srt/lora/lora_manager.py", line 1071, in init_memory_pool
+    self.memory_pool = LoRAMemoryPool(
+                       ^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/lora/mem_pool.py", line 245, in __init__
+    self.init_buffers(base_model)
+  File "/sgl-workspace/sglang/python/sglang/srt/lora/mem_pool.py", line 733, in init_buffers
+    init_buffer(
+  File "/sgl-workspace/sglang/python/sglang/srt/lora/mem_pool.py", line 679, in init_buffer
+    buffer[module_name] = alloc_per_layer(
+                          ^^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/lora/mem_pool.py", line 625, in alloc_per_layer
+    get_lora_shape_fn(
+  File "/sgl-workspace/sglang/python/sglang/srt/lora/mem_pool.py", line 446, in get_lora_A_shape
+    input_dim, _ = get_hidden_dim(
+                   ^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/lora/utils.py", line 182, in get_hidden_dim
+    return base_model.get_hidden_dim(module_name, layer_idx)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/models/qwen3_5.py", line 2446, in get_hidden_dim
+    return self.model.get_hidden_dim(module_name, layer_idx)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/models/qwen3_5.py", line 1787, in get_hidden_dim
+    raise NotImplementedError(
+NotImplementedError: get_hidden_dim not implemented for in_proj_z
+
+[2026-12-20 18:00:26] Received sigquit from a child process. It usually means the child failed.
+[2026-12-20 18:00:26] kill_process_tree called: parent_pid=1, include_parent=True, pid=1
+[2026-12-20 18:00:26] kill_process_tree called: parent_pid=1, include_parent=False, pid=1

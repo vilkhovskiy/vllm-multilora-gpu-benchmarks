@@ -1,0 +1,21 @@
+{
+  "engine": "vllm_0.35.0_bf16",
+  "label": "g4_r6_exp4_q9b_vllm_bf16_ml32",
+  "max_loras": 32,
+  "active_models_n": 32,
+  "concurrency": 16,
+  "num_requests": 128,
+  "ok_count": 128,
+  "error_count": 0,
+  "sample_errors": [],
+  "wall_s": 19.789,
+  "prompt_tokens": 37760,
+  "completion_tokens": 16384,
+  "out_tok_s": 827.93,
+  "cost_per_1m_out_tok_usd": 1.5098,
+  "ttft_p50_s": 0.2574,
+  "ttft_p95_s": 0.2825,
+  "e2e_p50_s": 2.4703,
+  "e2e_p95_s": 2.4954,
+  "peak_vram_gb": 83.163
+}
